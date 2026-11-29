@@ -1,11 +1,11 @@
 {
   "lessThanEqual": {
     "total": 369,
-    "percentage": 17.4
+    "percentage": 17.39
   },
   "greaterThan": {
-    "total": 1752,
-    "percentage": 82.6
+    "total": 1753,
+    "percentage": 82.61
   },
   "evenNumbers": {
     "total": 8,
@@ -16,7 +16,7 @@
     "percentage": 0.85
   },
   "mixedNumbers": {
-    "total": 2095,
+    "total": 2096,
     "percentage": 98.77
   }
 }

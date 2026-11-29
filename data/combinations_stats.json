@@ -2,31 +2,31 @@
   {
     "length": 7,
     "unique": 18643560,
-    "drawn": 2121,
+    "drawn": 2122,
     "percentage": 0.01
   },
   {
     "length": 6,
     "unique": 3838380,
-    "drawn": 14813,
+    "drawn": 14820,
     "percentage": 0.39
   },
   {
     "length": 5,
     "unique": 658008,
-    "drawn": 42918,
-    "percentage": 6.52
+    "drawn": 42939,
+    "percentage": 6.53
   },
   {
     "length": 4,
     "unique": 91390,
-    "drawn": 49890,
-    "percentage": 54.59
+    "drawn": 49916,
+    "percentage": 54.62
   },
   {
     "length": 3,
     "unique": 9880,
-    "drawn": 9767,
-    "percentage": 98.86
+    "drawn": 9770,
+    "percentage": 98.89
   }
 ]
