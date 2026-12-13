@@ -1,5 +1,5 @@
 {
-  "average": 494,
+  "average": 495,
   "distribution": [
     {
       "number": 6,
@@ -35,7 +35,7 @@
     },
     {
       "number": 17,
-      "frequency": 520
+      "frequency": 521
     },
     {
       "number": 19,
@@ -66,6 +66,10 @@
       "frequency": 508
     },
     {
+      "number": 34,
+      "frequency": 507
+    },
+    {
       "number": 4,
       "frequency": 506
     },
@@ -74,16 +78,12 @@
       "frequency": 506
     },
     {
-      "number": 34,
-      "frequency": 506
-    },
-    {
       "number": 20,
-      "frequency": 504
+      "frequency": 505
     },
     {
       "number": 13,
-      "frequency": 503
+      "frequency": 504
     },
     {
       "number": 2,
@@ -107,15 +107,15 @@
     },
     {
       "number": 33,
-      "frequency": 495
+      "frequency": 496
     },
     {
       "number": 15,
-      "frequency": 494
+      "frequency": 495
     },
     {
       "number": 21,
-      "frequency": 494
+      "frequency": 495
     },
     {
       "number": 18,
@@ -130,12 +130,12 @@
       "frequency": 484
     },
     {
-      "number": 35,
+      "number": 24,
       "frequency": 483
     },
     {
-      "number": 24,
-      "frequency": 482
+      "number": 35,
+      "frequency": 483
     },
     {
       "number": 31,

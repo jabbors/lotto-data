@@ -1,9 +1,17 @@
 {
-  "average": 9,
+  "average": 10,
   "distribution": [
     {
       "number": 12,
       "frequency": 16
+    },
+    {
+      "number": 13,
+      "frequency": 15
+    },
+    {
+      "number": 17,
+      "frequency": 15
     },
     {
       "number": 18,
@@ -15,14 +23,6 @@
     },
     {
       "number": 6,
-      "frequency": 14
-    },
-    {
-      "number": 13,
-      "frequency": 14
-    },
-    {
-      "number": 17,
       "frequency": 14
     },
     {
@@ -50,6 +50,10 @@
       "frequency": 11
     },
     {
+      "number": 21,
+      "frequency": 11
+    },
+    {
       "number": 27,
       "frequency": 11
     },
@@ -70,7 +74,7 @@
       "frequency": 10
     },
     {
-      "number": 21,
+      "number": 15,
       "frequency": 10
     },
     {
@@ -78,7 +82,7 @@
       "frequency": 10
     },
     {
-      "number": 15,
+      "number": 20,
       "frequency": 9
     },
     {
@@ -91,6 +95,10 @@
     },
     {
       "number": 32,
+      "frequency": 9
+    },
+    {
+      "number": 34,
       "frequency": 9
     },
     {
@@ -114,11 +122,11 @@
       "frequency": 8
     },
     {
-      "number": 20,
+      "number": 24,
       "frequency": 8
     },
     {
-      "number": 34,
+      "number": 33,
       "frequency": 8
     },
     {
@@ -126,15 +134,7 @@
       "frequency": 8
     },
     {
-      "number": 24,
-      "frequency": 7
-    },
-    {
       "number": 28,
-      "frequency": 7
-    },
-    {
-      "number": 33,
       "frequency": 7
     },
     {
