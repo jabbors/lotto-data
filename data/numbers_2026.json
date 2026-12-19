@@ -22,12 +22,12 @@
       "frequency": 15
     },
     {
-      "number": 6,
+      "number": 4,
       "frequency": 14
     },
     {
-      "number": 4,
-      "frequency": 13
+      "number": 6,
+      "frequency": 14
     },
     {
       "number": 22,
@@ -35,6 +35,14 @@
     },
     {
       "number": 14,
+      "frequency": 12
+    },
+    {
+      "number": 21,
+      "frequency": 12
+    },
+    {
+      "number": 27,
       "frequency": 12
     },
     {
@@ -46,15 +54,15 @@
       "frequency": 12
     },
     {
+      "number": 15,
+      "frequency": 11
+    },
+    {
       "number": 19,
       "frequency": 11
     },
     {
-      "number": 21,
-      "frequency": 11
-    },
-    {
-      "number": 27,
+      "number": 29,
       "frequency": 11
     },
     {
@@ -74,19 +82,19 @@
       "frequency": 10
     },
     {
-      "number": 15,
+      "number": 23,
       "frequency": 10
     },
     {
-      "number": 29,
+      "number": 40,
       "frequency": 10
     },
     {
-      "number": 20,
+      "number": 7,
       "frequency": 9
     },
     {
-      "number": 23,
+      "number": 20,
       "frequency": 9
     },
     {
@@ -106,15 +114,7 @@
       "frequency": 9
     },
     {
-      "number": 40,
-      "frequency": 9
-    },
-    {
       "number": 1,
-      "frequency": 8
-    },
-    {
-      "number": 7,
       "frequency": 8
     },
     {
